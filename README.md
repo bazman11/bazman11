@@ -11,17 +11,11 @@ BSc in Electrical Engineering, Faculty of Electrical Engineering, University of 
 **Data, cloud and delivery**: PostgreSQL, Docker, Azure, Render and Vercel, CI with GitHub Actions.  
 **Broadcast and sports tech**: live TV graphics with CasparCG, WPF control software and Blackmagic fill and key output.  
 **Graphics and research**: C++ and OpenGL for terrain erosion simulation.  
-**Also**: Java and Python from university projects.
 
 ### Things I've built
 
 **Press accreditation platform for FK Željezničar**  
 Live full-stack platform that replaces paper forms and e-mail chains in how FK Željezničar Sarajevo handles press and media accreditation for home matches. Designed and built end to end: backend, web app, steward scanner app, hosting and documentation.
-- Journalists self-register, a club admin approves them, and they request accreditations per match or a season pass. Admins review requests and the system issues printable PDF cards with photo, access zones and a QR code.
-- At the gate, stewards scan cards with a mobile web app: a PIN per match instead of user accounts, instant green / yellow / red verdicts, repeat-entry handling and a full scan log.
-- Also media outlet and contact management, e-mail notifications, automated press clipping from RSS / WordPress feeds and a bilingual (Bosnian / English) UI.
-- Built with .NET and Angular, with a club-scoped multi-tenant design and a strong focus on automated testing.
-- Scope: about 100 API endpoints, 2,000+ automated tests and roughly 37,000 lines of production code.
 
 **BigDataQA**  
 Upload a CSV and watch it move through a schema-agnostic data quality pipeline (ingestion, profiling, validation, cleansing, reporting, export) with live progress over Server-Sent Events.
